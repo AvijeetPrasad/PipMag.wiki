@@ -1,5 +1,3 @@
-Sure, I can update the README file links to match the format in your sidebar. Here's the updated README:
-
 ---
 # Home
 
