@@ -1,6 +1,3 @@
----
-# Home
-
 Welcome to the PipMag Wiki! PipMag is a Python package developed to provide a streamlined and intuitive interface for browsing and querying solar observations data collected by the Swedish Solar Telescope (SST).
 
 This project aims to assist astronomers and solar physicists in their research by offering a powerful tool to navigate through a vast amount of solar data. By simplifying the process of data retrieval and organization, PipMag enables scientists to focus on data analysis and discovery.
