@@ -1,3 +1,6 @@
+Sure, I can update the README file links to match the format in your sidebar. Here's the updated README:
+
+---
 # Home
 
 Welcome to the PipMag Wiki! PipMag is a Python package developed to provide a streamlined and intuitive interface for browsing and querying solar observations data collected by the Swedish Solar Telescope (SST).
@@ -8,15 +11,16 @@ In this wiki, you will find comprehensive documentation that guides you through 
 
 Here's an overview of what you can find in this wiki:
 
-- [Installation](link-to-installation-page): Detailed instructions on setting up PipMag in your local environment.
-- [Creating the SST Observations Database](link-to-creating-database-page): A guide to creating and interacting with the SST observations database.
-- [Configuration](link-to-configuration-page): Steps for setting up the `config.ini` file and obtaining the `ADS_DEV_KEY`.
-- [Working with Git Large File Storage (LFS)](link-to-git-lfs-page): A guide on how to use Git LFS when contributing large CSV files.
-- [Commit Message Guidelines](link-to-commit-message-guidelines-page): Best practices for writing meaningful commit messages.
-- [Repository Structure](link-to-repository-structure-page): An overview of the structure and content of the PipMag repository.
-- [Quicklook Movie Filename Convention](link-to-quicklook-movie-filename-convention-page): The convention used for naming quicklook movies.
-- [La Palma Data Frame Structure](link-to-la-palma-data-frame-structure-page): An explanation of the data frame structure used to store observations data.
+- [Installation](Installation.md): Detailed instructions on setting up PipMag in your local environment.
+- [Creating the SST Observations Database](Creating-the-SST-Observations-Database.md): A guide to creating and interacting with the SST observations database.
+- [Setting up Configuration File](Setting-up-configuration-file.md): Steps for setting up the `config.ini` file and obtaining the `ADS_DEV_KEY`.
+- [Working with Git Large File Storage (LFS)](Working-with-Git-Large-File-Storage-(LFS).md): A guide on how to use Git LFS when contributing large CSV files.
+- [Commit Message Guidelines](Commit-Message-Guidelines.md): Best practices for writing meaningful commit messages.
+- [Repository Structure](Repository-structure.md): An overview of the structure and content of the PipMag repository.
+- [Quicklook Movie Filename Convention](Quicklook-Movie-FIlename-Convention.md): The convention used for naming quicklook movies.
+- [La Palma Data Frame Structure](La-Palma-Data-Frame-Structure.md): An explanation of the data frame structure used to store observations data.
 
 Whether you're new to PipMag or an experienced user, this wiki is a valuable resource for understanding and effectively using the package. It's regularly updated to reflect the latest project status and to incorporate user feedback. If you have any questions or suggestions, feel free to raise an issue on the project's GitHub page.
 
 Happy exploring!
+---
