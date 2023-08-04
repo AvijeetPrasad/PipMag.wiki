@@ -4,6 +4,7 @@
 * [Creating the SST Observations Database](./Creating-the-SST-Observations-Database)
 * [La Palma Data Frame Structure](./La-Palma-Data-Frame-Structure)
 * [Quicklook Movie Filename Convention](./Quicklook-Movie-FIlename-Convention)
+* [Using the Query](./wiki/Using-the-Query)
 * [Working with Git Large File Storage (LFS)](./Working-with-Git-Large-File-Storage)
 * [Repository Structure](./Repository-structure)
 * [Commit Message Guidelines](./Commit-Message-Guidelines)
